@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+
+# Database files (contains student data - DO NOT upload)
+data/db.json
+data/db.json.*
+data/blobs.json
+data/opac.json
+data/photos/
+
+# Logs
+*.log
+library-server-debug.log
+
+# Backup files
+*.bak*
+public/*.backup*
+public/*.backup-*
+
+# Windows system files
+desktop.ini
+Thumbs.db
+
+# Keep the data folder structure (empty placeholder)
+!data/.gitkeep
